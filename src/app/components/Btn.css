@@ -1,0 +1,75 @@
+button {
+  position: relative;
+  display: flex;
+}
+
+/* Botão principal */
+.adventure-button {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 12px 24px;
+
+  background-color: white;
+  color: black;
+  font-size: clamp(0.8rem, 2vw, 1rem);
+  font-weight: 600;
+  border-radius: 50px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+}
+
+/* Elemento interno */
+.meio {
+  position: absolute;
+  top: 10px;
+  right: 45px;
+  width: 30px;
+  height: 30px;
+
+  background-color: white;
+  overflow: hidden;
+}
+
+/* Pseudo-elementos decorativos */
+.meio::before,
+.meio::after {
+  content: "";
+  position: absolute;
+  left: 5px;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  z-index: 100;
+}
+
+.meio::before {
+  top: -27px;
+  background-color: #312111;
+}
+
+.meio::after {
+  top: 27px;
+  background-color: #9c7c59;
+}
+
+/* Ícone circular */
+.icon-circle {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-left: 10px;
+  width: 50px;
+  height: 50px;
+
+  background-color: black;
+  border: 2px solid white;
+  border-radius: 50%;
+}
+
+/* SVG dentro do ícone */
+.icon-circle svg {
+  width: 18px;
+  height: 18px;
+}
